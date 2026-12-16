@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof FM | poidh x ChatEVM</title>
+<meta name="description" content="Listen to four poidh bounties. Their claims set the beat. A tiny language model on Ethereum writes the melody.">
+<meta property="og:title" content="Proof FM | poidh bounty #1601">
+<meta property="og:description" content="A record player for real poidh claims and ChatEVM replies. Play it, remix it, keep the WAV.">
+<meta property="og:image" content="https://raw.githubusercontent.com/mrbuho-O/proof-fm/main/docs/cover.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="tracks.js"></script><script defer src="player.js"></script>
+</head><body>
+<header><div class="brand"><i></i> Proof FM</div><div class="caps intro">poidh &nbsp; × &nbsp; ChatEVM</div><a href="#notes">Liner notes ↓</a></header>
+<main>
+<section class="deck">
+<div class="sleeve" id="sleeve">
+<div class="caps over"><span>Base / Ethereum</span><span id="side"></span></div>
+<div class="record" id="vinyl"><div class="label"><div id="art"></div><em></em></div></div>
+<div class="caps under"><span>Proof FM &nbsp; / &nbsp; Stereo</span><span id="rpm"></span></div>
+</div>
+<div class="info">
+<div class="caps line"><span id="count"></span><a id="origin" target="_blank" rel="noopener"></a></div>
+<h1 id="name"></h1>
+<div class="caps by">ChatEVM heard <span id="heard"></span></div>
+<blockquote id="quote"></blockquote>
+<div class="transport"><button class="round" id="play" aria-label="Play loop">▶</button><button id="prev" aria-label="Previous record">❮</button><button id="next" aria-label="Next record">❯</button><div class="grow"><div class="meters"><span id="time">0:00</span><span id="bpm"></span></div><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Playback position"></div></div>
+<div class="tools"><button id="save">↓ &nbsp; Save WAV</button><button id="share">Copy link</button></div>
+</div>
+</section>
+<section class="score">
+<div class="row"><div><h2>Claims set the beat</h2><p id="instrument">Each column plays one claim. The words above write the tune.</p></div><a class="caps" id="bar" target="_blank" rel="noopener"></a></div>
+<div id="pattern"></div>
+<div class="row control"><div><label for="seed">Start with claim </label><select id="seed"></select></div><button id="verify">Replay on Ethereum ↗</button></div>
+<div id="status" role="status"></div>
+</section>
+<section class="shelf"><h2>Flip through the crate</h2><div id="crate"></div></section>
+<section id="notes"><h2>Liner notes</h2>
+<p>Pick a record, hit play, then tap a column to jump to that claim. We took up to eight claims per bounty on Base and gave each its own bar. Their onchain IDs set the bass notes and percussion. Tap the claim number above the score to open the original bounty.</p>
+<p>The lead comes from <a href="https://chatevm.abxfs.app/">ChatEVM</a>, a language model running on Ethereum. A short phrase from the bounty title and the starting claim produce a repeatable reply. Letters choose notes, spaces leave rests and punctuation rings out. The model sees only the phrase. Treat its words as lyrics.</p>
+<p>Change the starting claim to rotate the beat and ask the model for another melody. Replay checks the answer through a read-only Ethereum call. It sends the phrase and public seed to a public RPC. No wallet needed. The four original records also work offline.</p>
+<details><summary>Inspect this record</summary><pre id="proof"></pre></details>
+</section></main>
+<footer><span>Made for <a href="https://poidh.xyz/base/bounty/1601">poidh #1601</a></span><a href="https://github.com/mrbuho-O/proof-fm">Source on GitHub ↗</a></footer>
+</body></html>
